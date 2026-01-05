@@ -21,7 +21,7 @@ from langchain_google_genai import ChatGoogleGenerativeAI
 # -------------------
 os.environ['GROQ_API_KEY']=os.getenv('GROQ_API_KEY')
 # llm=ChatGroq(model='llama-3.3-70b-versatile')
-llm=ChatGoogleGenerativeAI(model='gemini-2.5-pro',google_api_key="AIzaSyDhxvcbec4zyGRfXLYGUBfoyHL7kYhd3JI")
+llm=ChatGoogleGenerativeAI(model='gemini-2.5-pro',google_api_key="<your_api_key>")
 
 # -------------------
 # 2. Tools
