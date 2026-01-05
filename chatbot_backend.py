@@ -21,7 +21,7 @@ class ChatState(TypedDict):
 
 # llm=ChatGroq(model='llama-3.3-70b-versatile')
 # llm=ChatGroq(model='llama-3.1-8b-instant')
-llm=ChatGoogleGenerativeAI(model='gemini-2.5-pro',google_api_key="AIzaSyDhxvcbec4zyGRfXLYGUBfoyHL7kYhd3JI")
+llm=ChatGoogleGenerativeAI(model='gemini-2.5-pro',google_api_key="<your_api_key>")
 
 def chat_node(state : ChatState):
     res=llm.invoke(state['messages'])
